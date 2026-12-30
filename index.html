@@ -375,7 +375,7 @@ const CONFIG={
   {title:"Services Breakdown", sample:true, labels:["Short-form","AI Video","Ads/UGC","YouTube"], values:[40,25,20,15]},
   {title:"Audience / Results", sample:true, labels:["Group A","Group B","Group C"], values:[50,30,20]}
  ],
- youtube:"",    // paste your YouTube channel link here when your channel is ready
+ youtube:"https://www.youtube.com/@EmmanuelOriade-l4d",    // paste your YouTube channel link here when your channel is ready
  projects:[
   {k:"AI",url:"",img:"",t:"AI Cinematic Short",d:"Concept project · Cinematic AI videos",g:"#0e1f36,#3d8af5",i:"🎬"},
   {k:"Reels & TikTok",url:"",img:"",t:"Reels Edit Concept",d:"Personal project · Short-form pacing",g:"#1d57a8,#237af5",i:"📱"},
@@ -387,7 +387,7 @@ document.querySelectorAll('[data-photo]').forEach(i=>i.src=CONFIG.photo);
 const $=s=>document.querySelector(s),rail=$('#rail');
 rail.innerHTML=CONFIG.projects.map(p=>`<article class="pc"><div class="im" style="background:linear-gradient(135deg,${p.g})"><em>CONCEPT · COMING SOON</em>${p.i}</div><div class="tx"><h3>${p.t}</h3><p>${p.d}</p></div></article>`).join('');
 $('#nx').onclick=()=>rail.scrollBy({left:460,behavior:'smooth'});$('#pv').onclick=()=>rail.scrollBy({left:-460,behavior:'smooth'});
-const L={email:CONFIG.email&&'mailto:'+CONFIG.email,whatsapp:CONFIG.whatsapp&&'https://wa.me/'+CONFIG.whatsapp,instagram:CONFIG.instagram,facebook:CONFIG.facebook,youtube:CONFIG.youtube||'https://www.youtube.com'};
+const L={email:CONFIG.email&&'mailto:'+CONFIG.email,whatsapp:CONFIG.whatsapp&&'https://wa.me/'+CONFIG.whatsapp,instagram:CONFIG.instagram,facebook:CONFIG.facebook,youtube:CONFIG.youtube||'https://www.youtube.com/@EmmanuelOriade-l4d'};
 document.querySelectorAll('[data-l]').forEach(a=>{const u=L[a.dataset.l];if(u){a.href=u;a.target='_blank';a.rel='noopener'}else a.style.display='none'});
 $('#soc').innerHTML=[['WhatsApp','whatsapp'],['Instagram','instagram'],['Facebook','facebook'],['YouTube','youtube'],['Email','email']].filter(c=>L[c[1]]).map(c=>`<a class="btn out" href="${L[c[1]]}" target="_blank" rel="noopener"><span>${c[0]}</span></a>`).join('');
 if(L.whatsapp){$('#chat').href=L.whatsapp;$('#chat').target='_blank';$('#chat').rel='noopener'}
